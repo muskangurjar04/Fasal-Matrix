@@ -1,5 +1,6 @@
-streamlit
+streamlit[auth]
 pandas
 scikit-learn==1.7.2
 joblib
 requests
+httpx>=0.27.0
